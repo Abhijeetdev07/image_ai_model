@@ -1,14 +1,14 @@
 # image_ai_model
 
-# Image Classification AI using CNN
+## Image Classification AI using CNN
 
-## About the Project
+### About the Project
 
 This is a beginner-friendly image classification project built using Python and PyTorch. I created and trained a Convolutional Neural Network (CNN) from scratch to recognize three types of images: Cats, Dogs, and Automobiles.
 
 The model was trained using the CIFAR-10 dataset and learned to identify image patterns through training.
 
-## Technologies Used
+### Technologies Used
 
 - Python
 - PyTorch
@@ -18,7 +18,7 @@ The model was trained using the CIFAR-10 dataset and learned to identify image p
 - Pillow
 - Jupyter Notebook
 
-## Dataset
+### Dataset
 
 Used the CIFAR-10 dataset for training and testing.
 
@@ -28,7 +28,7 @@ Used the CIFAR-10 dataset for training and testing.
 - Categories: Cat, Dog, Automobile
 - Image size: 32 × 32 pixels
 
-## Model Architecture
+### Model Architecture
 
 Built a small CNN with:
 - Convolutional layers
@@ -38,12 +38,12 @@ Built a small CNN with:
 
 The model was trained for 5 epochs using the Adam optimizer.
 
-## Results
+### Results
 
 - Training Accuracy: 67.76%
 - Testing Accuracy: 68.00%
 
-## Project Features
+### Project Features
 
 - Image loading and preprocessing
 - CNN model creation from scratch
@@ -52,7 +52,7 @@ The model was trained for 5 epochs using the Adam optimizer.
 - Saving trained model weights
 - Predicting categories for new images
 
-## How to Run
+### How to Run
 
 1. Clone this repository.
 2. Install the required libraries:
@@ -65,7 +65,7 @@ pip install torch torchvision matplotlib pillow numpy
 4. Run the notebook cells step by step.
 5. Train the model and test it with your own images.
 
-## Model File
+### Model File
 
 The trained model weights are saved as `imageai_model.pth`.
 
